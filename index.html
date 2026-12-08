@@ -8,7 +8,7 @@
   <link rel="shortcut icon" type="image/png" href="favicon.png"/>
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;700;800&display=swap" rel="stylesheet"/>
-  <link rel="stylesheet" href="style.css?v=2026-11-27d"/>
+  <link rel="stylesheet" href="style.css?v=2026-12-09"/>
 </head>
 <body>
 
@@ -238,146 +238,180 @@
 
         <!-- AutoVRse: one company, four roles shown as a ladder (newest first) -->
         <div class="exp-item">
-          <div class="exp-period">Aug 2021 — Present</div>
-          <div class="exp-content">
-            <div class="exp-role">AutoVRse</div>
-            <div class="exp-company">Bengaluru · Intern to Technical Product Manager in under four years</div>
+          <button class="exp-head" type="button" aria-expanded="false" aria-controls="exp-body-1">
+            <span class="exp-role">AutoVRse</span>
+            <span class="exp-period">Aug 2021 — Present</span>
+            <span class="exp-company">Bengaluru · Intern to Technical Product Manager in under four years</span>
+            <span class="exp-toggle" aria-hidden="true"></span>
+          </button>
+          <div class="exp-body" id="exp-body-1">
+            <div class="exp-body-inner">
+              <div class="exp-detail">
+                <div class="exp-ladder">
 
-            <div class="exp-ladder">
+                  <div class="exp-step exp-step-current">
+                    <div class="exp-step-head">
+                      <span class="exp-step-title">Technical Product Manager, XR</span>
+                      <span class="exp-step-date">May 2025 — Present</span>
+                    </div>
 
-              <div class="exp-step exp-step-current">
-                <div class="exp-step-head">
-                  <span class="exp-step-title">Technical Product Manager, XR</span>
-                  <span class="exp-step-date">May 2025 — Present</span>
+                    <div class="exp-project">Standard Industry Modules · <a href="https://www.meta.com/en-gb/experiences/autovrse-standard-industry-modules/1046743811173548/" target="_blank" rel="noopener">Meta Quest Store &#8599;</a></div>
+                    <ul class="exp-bullets">
+                      <li>Conceived and owned AutoVRse's first standalone VR training app end to end, from the pitch through creative direction and technical leadership to public launch on the Meta Quest Store</li>
+                      <li>Restructured the storyboards for all 12 modules, reworking how safety concepts are sequenced and taught in VR: lockout/tagout (mechanical and electrical), electrical safety, gas cutting, welding, working at height, confined spaces, forklift, fire safety, PPE, defensive driving and conveyor belt safety</li>
+                      <li>Drove the art direction and the overall look and feel of the in-headset experience, and led developers and 3D artists through the full content overhaul, from storyboard to final build</li>
+                      <li>Built the post-launch growth plan, mapping the store discovery funnel (reach → clicks → conversions) and setting priorities across marketing, store listing optimisation and pricing</li>
+                      <li>Ran competitive research across VR training apps on the Quest Store and proposed a restructured business model: a one-time retail purchase alongside a separate enterprise tier</li>
+                    </ul>
+
+                    <div class="exp-project">VRsebuilder · No-code VR creation platform</div>
+                    <ul class="exp-bullets">
+                      <li>Own the roadmap for the company's flagship developer product, a Unity framework that lets non-technical creators build and publish VR from a web front end</li>
+                      <li>Turn requirements from C-suite leadership and enterprise clients into prioritised backlogs, user stories and sprint plans, keeping engineering, design and QA aligned</li>
+                      <li>Run the team behind the Portfolio Demo App: the sales team's lead-generation showcase of every finished VR training module, which doubles as a trial environment for new features, keeping experiments away from production</li>
+                      <li>Set up feature promotion criteria and gating workflows, a repeatable process for shipping new capabilities safely to enterprise developers</li>
+                    </ul>
+                  </div>
+
+                  <div class="exp-step">
+                    <div class="exp-step-head">
+                      <span class="exp-step-title">Project Manager</span>
+                      <span class="exp-step-date">May 2022 — Apr 2025</span>
+                    </div>
+                    <div class="exp-project">Unity VR framework · Web 3D · Web 360 · Custom VR</div>
+                    <ul class="exp-bullets">
+                      <li>Co-led the company's proprietary Unity VR framework from scratch to v1: mapped feature requirements, built the timelines and coordinated a team of 10–15 (Unity developers, full-stack and deployment engineers, QA, art and learning design)</li>
+                      <li>Delivered two Web 3D projects in parallel in about two months, an automotive showroom for <strong>UD Trucks</strong> and a product showroom for <strong>Godrej</strong>, with Three.js, React Three Fiber and AWS (S3, EC2)</li>
+                      <li>Turned that delivery process into a customisable Web Showroom product, templated across 3 live client projects and launched after six months of iteration</li>
+                      <li>Took over as product manager for the Virtual 360 Tour product, ran a full feature and requirements survey with the developer and CTO, and released versions 2 and 3</li>
+                      <li>Account-managed four <strong>Godrej</strong> projects (two Web 3D, two Web 360), handling post-deployment pipelines and the ongoing client relationship</li>
+                      <li>Led a team of 6 (developer, framework engineer, learning designer, 3D artist, UI/UX, QA) to deliver a VR employee-onboarding experience for <strong>GSK Pharma</strong> in two months</li>
+                      <li>Delivered custom VR across industries: an EV showroom for <strong>Zuge Electric</strong>, an aircraft taxiing showcase for <strong>ePlane</strong> and an automotive testing-equipment experience for <strong>KPIT</strong></li>
+                      <li>Directed 8 branded 3D videos for <strong>Birla Carbon</strong>, covering storyboarding, concept development and camera direction, and built an external vendor network for 3D video production</li>
+                    </ul>
+                  </div>
+
+                  <div class="exp-step">
+                    <div class="exp-step-head">
+                      <span class="exp-step-title">SDE, AR/VR</span>
+                      <span class="exp-step-date">Nov 2021 — Apr 2022</span>
+                    </div>
+                    <div class="exp-project">TransfrVR account · Unity VR training</div>
+                    <ul class="exp-bullets">
+                      <li>Delivered a full VR training experience for <strong>TransfrVR</strong> (Fast Company's Most Innovative Companies 2024, $40M+ raised) in my first four months as an SDE (C#, Blender), and was promoted to project manager for the account</li>
+                      <li>Cut delivery time from 4+ months to 1.5 months across successive projects through better planning, estimation and execution</li>
+                      <li>Grew and led a cross-functional team of 8 that delivered 9 VR training projects for <strong>TransfrVR</strong></li>
+                      <li>Worked as subject-matter expert, experience designer and QA lead at the same time, writing storyboards and resolving framework-level technical issues</li>
+                      <li>Trained incoming project managers on the internal delivery pipeline and client management</li>
+                    </ul>
+                  </div>
+
+                  <div class="exp-step">
+                    <div class="exp-step-head">
+                      <span class="exp-step-title">SDE Intern, AR/VR</span>
+                      <span class="exp-step-date">Aug 2021 — Oct 2021</span>
+                    </div>
+                    <ul class="exp-bullets">
+                      <li>Developed for live VR training experiences on the <strong>TransfrVR</strong> account using its Unity framework (C#, Blender), and converted the internship into a full-time SDE role</li>
+                    </ul>
+                  </div>
+
                 </div>
-
-                <div class="exp-project">Standard Industry Modules · <a href="https://www.meta.com/en-gb/experiences/autovrse-standard-industry-modules/1046743811173548/" target="_blank" rel="noopener">Meta Quest Store &#8599;</a></div>
-                <ul class="exp-bullets">
-                  <li>Conceived and owned AutoVRse's first standalone VR training app end to end, from the pitch through creative direction and technical leadership to public launch on the Meta Quest Store</li>
-                  <li>Restructured the storyboards for all 12 modules, reworking how safety concepts are sequenced and taught in VR: lockout/tagout (mechanical and electrical), electrical safety, gas cutting, welding, working at height, confined spaces, forklift, fire safety, PPE, defensive driving and conveyor belt safety</li>
-                  <li>Drove the art direction and the overall look and feel of the in-headset experience, and led developers and 3D artists through the full content overhaul, from storyboard to final build</li>
-                  <li>Built the post-launch growth plan, mapping the store discovery funnel (reach → clicks → conversions) and setting priorities across marketing, store listing optimisation and pricing</li>
-                  <li>Ran competitive research across VR training apps on the Quest Store and proposed a restructured business model: a one-time retail purchase alongside a separate enterprise tier</li>
-                </ul>
-
-                <div class="exp-project">VRsebuilder · No-code VR creation platform</div>
-                <ul class="exp-bullets">
-                  <li>Own the roadmap for the company's flagship developer product, a Unity framework that lets non-technical creators build and publish VR from a web front end</li>
-                  <li>Turn requirements from C-suite leadership and enterprise clients into prioritised backlogs, user stories and sprint plans, keeping engineering, design and QA aligned</li>
-                  <li>Run the team behind the Portfolio Demo App: the sales team's lead-generation showcase of every finished VR training module, which doubles as a trial environment for new features, keeping experiments away from production</li>
-                  <li>Set up feature promotion criteria and gating workflows, a repeatable process for shipping new capabilities safely to enterprise developers</li>
-                </ul>
               </div>
-
-              <div class="exp-step">
-                <div class="exp-step-head">
-                  <span class="exp-step-title">Project Manager</span>
-                  <span class="exp-step-date">May 2022 — Apr 2025</span>
-                </div>
-                <div class="exp-project">Unity VR framework · Web 3D · Web 360 · Custom VR</div>
-                <ul class="exp-bullets">
-                  <li>Co-led the company's proprietary Unity VR framework from scratch to v1: mapped feature requirements, built the timelines and coordinated a team of 10–15 (Unity developers, full-stack and deployment engineers, QA, art and learning design)</li>
-                  <li>Delivered two Web 3D projects in parallel in about two months, an automotive showroom for <strong>UD Trucks</strong> and a product showroom for <strong>Godrej</strong>, with Three.js, React Three Fiber and AWS (S3, EC2)</li>
-                  <li>Turned that delivery process into a customisable Web Showroom product, templated across 3 live client projects and launched after six months of iteration</li>
-                  <li>Took over as product manager for the Virtual 360 Tour product, ran a full feature and requirements survey with the developer and CTO, and released versions 2 and 3</li>
-                  <li>Account-managed four <strong>Godrej</strong> projects (two Web 3D, two Web 360), handling post-deployment pipelines and the ongoing client relationship</li>
-                  <li>Led a team of 6 (developer, framework engineer, learning designer, 3D artist, UI/UX, QA) to deliver a VR employee-onboarding experience for <strong>GSK Pharma</strong> in two months</li>
-                  <li>Delivered custom VR across industries: an EV showroom for <strong>Zuge Electric</strong>, an aircraft taxiing showcase for <strong>ePlane</strong> and an automotive testing-equipment experience for <strong>KPIT</strong></li>
-                  <li>Directed 8 branded 3D videos for <strong>Birla Carbon</strong>, covering storyboarding, concept development and camera direction, and built an external vendor network for 3D video production</li>
-                </ul>
-              </div>
-
-              <div class="exp-step">
-                <div class="exp-step-head">
-                  <span class="exp-step-title">SDE, AR/VR</span>
-                  <span class="exp-step-date">Nov 2021 — Apr 2022</span>
-                </div>
-                <div class="exp-project">TransfrVR account · Unity VR training</div>
-                <ul class="exp-bullets">
-                  <li>Delivered a full VR training experience for <strong>TransfrVR</strong> (Fast Company's Most Innovative Companies 2024, $40M+ raised) in my first four months as an SDE (C#, Blender), and was promoted to project manager for the account</li>
-                  <li>Cut delivery time from 4+ months to 1.5 months across successive projects through better planning, estimation and execution</li>
-                  <li>Grew and led a cross-functional team of 8 that delivered 9 VR training projects for <strong>TransfrVR</strong></li>
-                  <li>Worked as subject-matter expert, experience designer and QA lead at the same time, writing storyboards and resolving framework-level technical issues</li>
-                  <li>Trained incoming project managers on the internal delivery pipeline and client management</li>
-                </ul>
-              </div>
-
-              <div class="exp-step">
-                <div class="exp-step-head">
-                  <span class="exp-step-title">SDE Intern, AR/VR</span>
-                  <span class="exp-step-date">Aug 2021 — Oct 2021</span>
-                </div>
-                <ul class="exp-bullets">
-                  <li>Developed for live VR training experiences on the <strong>TransfrVR</strong> account using its Unity framework (C#, Blender), and converted the internship into a full-time SDE role</li>
-                </ul>
-              </div>
-
             </div>
           </div>
         </div>
 
         <div class="exp-item">
-          <div class="exp-period">Sep 2018 — Aug 2019</div>
-          <div class="exp-content">
-            <div class="exp-role">Graduate Apprentice Trainee, Production &amp; Planning</div>
-            <div class="exp-company">Sandvik Asia, Mining and Rock Technology division — Pune</div>
-            <ul class="exp-bullets">
-              <li>Coordinated production across Planning, Purchase, Warehouse, Sales and QA to meet shipping deadlines for heavy mining machinery exported worldwide</li>
-              <li>Managed 5 assembly lines and a team of 25 technologists, preparing production schedules and resource allocation for optimum output</li>
-              <li>Led requirements scoping, data collection and dashboards for an Industry 4.0 initiative to digitise the Production Process Management System, acting as the technical bridge between the production floor and Sandvik's IT department</li>
-              <li>Kept build traceability and documentation to engineering standards, tagging every part to its engineering documents</li>
-              <li>Owned the electrical and automation systems review for machines under assembly, and wrote SOPs for automated machine testing as part of Operational Excellence, applying 5S and lean manufacturing</li>
-              <li>Ran electrical safety on the line: control panel inspections, hazard and incident investigations, and resolving problems found during assembly and testing</li>
-            </ul>
+          <button class="exp-head" type="button" aria-expanded="false" aria-controls="exp-body-2">
+            <span class="exp-role">Graduate Apprentice Trainee, Production &amp; Planning</span>
+            <span class="exp-period">Sep 2018 — Aug 2019</span>
+            <span class="exp-company">Sandvik Asia, Mining and Rock Technology division — Pune</span>
+            <span class="exp-toggle" aria-hidden="true"></span>
+          </button>
+          <div class="exp-body" id="exp-body-2">
+            <div class="exp-body-inner">
+              <div class="exp-detail">
+                <ul class="exp-bullets">
+                  <li>Coordinated production across Planning, Purchase, Warehouse, Sales and QA to meet shipping deadlines for heavy mining machinery exported worldwide</li>
+                  <li>Managed 5 assembly lines and a team of 25 technologists, preparing production schedules and resource allocation for optimum output</li>
+                  <li>Led requirements scoping, data collection and dashboards for an Industry 4.0 initiative to digitise the Production Process Management System, acting as the technical bridge between the production floor and Sandvik's IT department</li>
+                  <li>Kept build traceability and documentation to engineering standards, tagging every part to its engineering documents</li>
+                  <li>Owned the electrical and automation systems review for machines under assembly, and wrote SOPs for automated machine testing as part of Operational Excellence, applying 5S and lean manufacturing</li>
+                  <li>Ran electrical safety on the line: control panel inspections, hazard and incident investigations, and resolving problems found during assembly and testing</li>
+                </ul>
+              </div>
+            </div>
           </div>
         </div>
 
         <div class="exp-item">
-          <div class="exp-period">Dec 2017 — Jun 2018</div>
-          <div class="exp-content">
-            <div class="exp-role">Head of Growth</div>
-            <div class="exp-company">Desintox Technologies — Kochi · Powered mobility startup</div>
-            <ul class="exp-bullets">
-              <li>Joined as one of a core team of 4 at a healthcare startup building powered wheelchairs, including a patented multi-mode chair that converts between standing, bed and standard wheelchair modes</li>
-              <li>Managed production end to end, from domestic and international parts procurement to external welding and upholstery vendors, sustaining sales of 3–5 units a month</li>
-              <li>Helped expand the lineup with 2 new products and supported IP development for a fifth patent</li>
-              <li>Ran market research to inform roadmap and growth decisions, built pitch decks and led investor and grant committee presentations, helping secure ₹3 lakh in early funding from Kerala Startup Mission</li>
-            </ul>
+          <button class="exp-head" type="button" aria-expanded="false" aria-controls="exp-body-3">
+            <span class="exp-role">Head of Growth</span>
+            <span class="exp-period">Dec 2017 — Jun 2018</span>
+            <span class="exp-company">Desintox Technologies — Kochi · Powered mobility startup</span>
+            <span class="exp-toggle" aria-hidden="true"></span>
+          </button>
+          <div class="exp-body" id="exp-body-3">
+            <div class="exp-body-inner">
+              <div class="exp-detail">
+                <ul class="exp-bullets">
+                  <li>Joined as one of a core team of 4 at a healthcare startup building powered wheelchairs, including a patented multi-mode chair that converts between standing, bed and standard wheelchair modes</li>
+                  <li>Managed production end to end, from domestic and international parts procurement to external welding and upholstery vendors, sustaining sales of 3–5 units a month</li>
+                  <li>Helped expand the lineup with 2 new products and supported IP development for a fifth patent</li>
+                  <li>Ran market research to inform roadmap and growth decisions, built pitch decks and led investor and grant committee presentations, helping secure ₹3 lakh in early funding from Kerala Startup Mission</li>
+                </ul>
+              </div>
+            </div>
           </div>
         </div>
 
         <div class="exp-item">
-          <div class="exp-period">2017</div>
-          <div class="exp-content">
-            <div class="exp-role">Robotics &amp; Automation Internships</div>
-            <div class="exp-company">Three one-month internships</div>
-            <ul class="exp-bullets">
-              <li><strong>TAL Manufacturing Solutions (Tata Motors), Pune:</strong> built a computer-vision object-handling system in OpenCV and Python for TAL Brabo, India's first indigenously designed and manufactured articulated industrial robot</li>
-              <li><strong>Automation and Control Systems, Pune:</strong> PLC programming with CODESYS and Allen-Bradley RSLogix 500, SCADA operations in RSView32 Works, and hands-on programming of an ABB IRB 1410 six-axis industrial robot in ABB RobotStudio</li>
-              <li><strong>Srishti Robotics Technologies, Kochi:</strong> delivered 5 integrated projects with microcontrollers, digital and analog sensor interfacing, Arduino, Raspberry Pi and Python</li>
-            </ul>
+          <button class="exp-head" type="button" aria-expanded="false" aria-controls="exp-body-4">
+            <span class="exp-role">Robotics &amp; Automation Internships</span>
+            <span class="exp-period">2017</span>
+            <span class="exp-company">Three one-month internships</span>
+            <span class="exp-toggle" aria-hidden="true"></span>
+          </button>
+          <div class="exp-body" id="exp-body-4">
+            <div class="exp-body-inner">
+              <div class="exp-detail">
+                <ul class="exp-bullets">
+                  <li><strong>TAL Manufacturing Solutions (Tata Motors), Pune:</strong> built a computer-vision object-handling system in OpenCV and Python for TAL Brabo, India's first indigenously designed and manufactured articulated industrial robot</li>
+                  <li><strong>Automation and Control Systems, Pune:</strong> PLC programming with CODESYS and Allen-Bradley RSLogix 500, SCADA operations in RSView32 Works, and hands-on programming of an ABB IRB 1410 six-axis industrial robot in ABB RobotStudio</li>
+                  <li><strong>Srishti Robotics Technologies, Kochi:</strong> delivered 5 integrated projects with microcontrollers, digital and analog sensor interfacing, Arduino, Raspberry Pi and Python</li>
+                </ul>
+              </div>
+            </div>
           </div>
         </div>
 
         <div class="exp-item">
-          <div class="exp-period">Alongside work</div>
-          <div class="exp-content">
-            <div class="exp-role">Independent XR Creator</div>
-            <div class="exp-company">CHARMSEER — Meta Quest · YouTube · itch.io · Snapchat · Instagram</div>
-            <ul class="exp-bullets">
-              <li><strong>Now:</strong> building <a href="petalworks/">Petalworks</a> solo, a hands-first mixed-reality focus app for Meta Quest, taking it from design to store across 20+ headset builds and 180+ playtest notes; launching on the Meta Quest Store in December 2026</li>
-              <li>Designed and shipped AR filters across Instagram and Snapchat platforms</li>
-              <li>Built and published indie games on itch.io using Unity</li>
-              <li>Produced XR project videos and tutorials on YouTube</li>
-            </ul>
+          <button class="exp-head" type="button" aria-expanded="false" aria-controls="exp-body-5">
+            <span class="exp-role">Independent XR Creator</span>
+            <span class="exp-period">Alongside work</span>
+            <span class="exp-company">CHARMSEER — Meta Quest · YouTube · itch.io · Snapchat · Instagram</span>
+            <span class="exp-toggle" aria-hidden="true"></span>
+          </button>
+          <div class="exp-body" id="exp-body-5">
+            <div class="exp-body-inner">
+              <div class="exp-detail">
+                <ul class="exp-bullets">
+                  <li><strong>Now:</strong> building <a href="petalworks/">Petalworks</a> solo, a hands-first mixed-reality focus app for Meta Quest, taking it from design to store across 20+ headset builds and 180+ playtest notes; launching on the Meta Quest Store in December 2026</li>
+                  <li>Designed and shipped AR filters across Instagram and Snapchat platforms</li>
+                  <li>Built and published indie games on itch.io using Unity</li>
+                  <li>Produced XR project videos and tutorials on YouTube</li>
+                </ul>
+              </div>
+            </div>
           </div>
         </div>
 
         <div class="exp-item">
-          <div class="exp-period">2013 — 2017</div>
-          <div class="exp-content">
-            <div class="exp-role">B.E., Electrical and Electronics Engineering</div>
-            <div class="exp-company">Government Engineering College Thrissur — University of Calicut</div>
+          <div class="exp-head exp-head-static">
+            <span class="exp-role">B.E., Electrical and Electronics Engineering</span>
+            <span class="exp-period">2013 — 2017</span>
+            <span class="exp-company">Government Engineering College Thrissur — University of Calicut</span>
           </div>
         </div>
 
@@ -412,6 +446,6 @@
     <span>© 2026 charmseer &nbsp;·&nbsp; Built with intention &nbsp;</span>
   </footer>
 
-  <script src="script.js?v=2026-11-27d"></script>
+  <script src="script.js?v=2026-12-09"></script>
 </body>
 </html>

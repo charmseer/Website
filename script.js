@@ -146,6 +146,19 @@
 })();
 
 
+/* === EXPERIENCE ACCORDION (+ / −) === */
+(function () {
+  document.querySelectorAll('.exp-item').forEach(item => {
+    const head = item.querySelector('button.exp-head');
+    if (!head) return;
+    head.addEventListener('click', () => {
+      const open = item.classList.toggle('open');
+      head.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+})();
+
+
 /* === ACTIVE NAV HIGHLIGHT (scroll spy) === */
 (function () {
   const sections = document.querySelectorAll('main section[id]');

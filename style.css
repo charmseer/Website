@@ -631,39 +631,115 @@ h2.hero-title span {
   flex-direction: column;
 }
 
+/* Each entry is one row: role · period · company · +/−.
+   Clicking the row opens the detail underneath (see script.js). */
 .exp-item {
-  display: grid;
-  grid-template-columns: 180px 1fr;
-  gap: 3rem;
-  padding: 2.2rem 0;
+  --exp-cols: minmax(0, 1.3fr) minmax(0, 0.8fr) minmax(0, 1.5fr) 2rem;
+  --exp-gap: 2rem;
   border-bottom: 1px solid var(--border2);
   transition: border-color 0.3s;
 }
 .exp-item:first-child { border-top: 1px solid var(--border2); }
-.exp-item:hover { border-color: var(--border); }
+.exp-item:hover,
+.exp-item.open { border-color: var(--border); }
 
-.exp-period {
-  font-family: 'Space Mono', monospace;
-  font-size: 0.65rem;
-  color: var(--text2);
-  letter-spacing: 0.1em;
-  padding-top: 0.25rem;
-  flex-shrink: 0;
+.exp-head {
+  display: grid;
+  grid-template-columns: var(--exp-cols);
+  column-gap: var(--exp-gap);
+  align-items: center;
+  width: 100%;
+  padding: 1.6rem 0;
+  background: none;
+  border: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+}
+button.exp-head { cursor: pointer; }
+.exp-head:focus-visible {
+  outline: 1px solid var(--accent);
+  outline-offset: 4px;
 }
 
 .exp-role {
   font-size: 1.05rem;
   font-weight: 700;
   color: var(--text);
-  margin-bottom: 0.25rem;
+}
+
+.exp-period {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.65rem;
+  color: var(--text2);
+  letter-spacing: 0.1em;
 }
 
 .exp-company {
   font-family: 'Space Mono', monospace;
   font-size: 0.68rem;
   color: var(--accent);
-  margin-bottom: 0.9rem;
   letter-spacing: 0.08em;
+  line-height: 1.6;
+}
+
+/* + that turns into − : two bars, the vertical one folds flat when open */
+.exp-toggle {
+  position: relative;
+  justify-self: end;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  transition: background 0.25s;
+}
+.exp-toggle::before,
+.exp-toggle::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 12px;
+  height: 1.5px;
+  background: var(--text);
+  transform: translate(-50%, -50%);
+  transition: transform 0.3s ease, background 0.25s;
+}
+.exp-toggle::after { transform: translate(-50%, -50%) rotate(90deg); }
+.exp-head:hover .exp-toggle { background: var(--accent-glow); }
+.exp-head:hover .exp-toggle::before,
+.exp-head:hover .exp-toggle::after { background: var(--accent); }
+.exp-item.open .exp-toggle::after { transform: translate(-50%, -50%) rotate(0deg); }
+
+/* Collapsible panel: animates its height through grid rows */
+.exp-body {
+  display: grid;
+  grid-template-rows: 0fr;
+  visibility: hidden;
+  transition: grid-template-rows 0.35s ease, visibility 0s linear 0.35s;
+}
+.exp-item.open .exp-body {
+  grid-template-rows: 1fr;
+  visibility: visible;
+  transition: grid-template-rows 0.35s ease, visibility 0s;
+}
+.exp-body-inner {
+  display: grid;
+  grid-template-columns: var(--exp-cols);
+  column-gap: var(--exp-gap);
+  overflow: hidden;
+  min-height: 0;
+}
+/* detail sits under the period column, like the reference */
+.exp-detail {
+  grid-column: 2 / -1;
+  padding-bottom: 1.8rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .exp-body,
+  .exp-item.open .exp-body,
+  .exp-toggle::before,
+  .exp-toggle::after { transition: none; }
 }
 
 .exp-bullets {
@@ -698,7 +774,7 @@ h2.hero-title span {
 /* Several roles at one company, newest first, joined by a timeline line */
 .exp-ladder {
   position: relative;
-  margin-top: 1.6rem;
+  margin-top: 0.2rem;
   padding-left: 1.6rem;
   border-left: 1px solid var(--border);
 }
@@ -881,11 +957,17 @@ footer {
     gap: 2.5rem;
   }
 
-  .exp-item {
-    grid-template-columns: 1fr;
-    gap: 0.4rem;
+  /* stack role / period / company, keep the +/− on the right */
+  .exp-head {
+    grid-template-columns: minmax(0, 1fr) 2rem;
+    row-gap: 0.4rem;
+    column-gap: 1rem;
   }
-  .exp-period { padding-top: 0; }
+  .exp-head .exp-role    { grid-column: 1; grid-row: 1; }
+  .exp-head .exp-period  { grid-column: 1; grid-row: 2; }
+  .exp-head .exp-company { grid-column: 1; grid-row: 3; }
+  .exp-head .exp-toggle  { grid-column: 2; grid-row: 1 / 4; align-self: center; }
+  .exp-body-inner { display: block; }
 
   .contact-inner { padding: 3rem 1.5rem; }
 
